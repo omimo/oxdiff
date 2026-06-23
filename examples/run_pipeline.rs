@@ -17,7 +17,7 @@ fn main() -> Result<()> {
     let mut steps  = 10usize;
     let mut width  = 512usize;
     let mut height = 512usize;
-    let mut out    = "output_rust.png".to_string();
+    let mut out    = "output.png".to_string();
     let mut ep     = "cpu".to_string();
 
     let args: Vec<String> = env::args().skip(1).collect();
